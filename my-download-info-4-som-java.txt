@@ -1,0 +1,5 @@
+# Download Information
+
+* Source ... : https://github.com/SOM-st/som-java
+* Version .. : Latest commit 3fab8ac on 13 Feb 2019
+  
